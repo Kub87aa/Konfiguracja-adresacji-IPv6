@@ -8,6 +8,9 @@ Projekt sieciowy ze studiów trasowania IPv6 na routerze oraz weryfikację komun
 * Włączenie przekazywania pakietów IPv6 (`ipv6 unicast-routing`) na routerze `R1`.
 * Przypisanie adresów IPv6 oraz adresów *link-local* (`FE80::1`) jako bramy domyślnej na interfejsach i hostach[cite: 3].
 
+* 
+<img width="742" height="456" alt="image" src="https://github.com/user-attachments/assets/8bff23e5-b7d1-4254-a737-b2c218ccd04b" />
+
 ## Tabela adresacji
 
 | Urządzenie | Interfejs / Karta | Adres IPv6 / Prefiks | Brama domyślna |
